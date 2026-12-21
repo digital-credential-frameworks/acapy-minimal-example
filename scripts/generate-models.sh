@@ -11,7 +11,7 @@ if [ -z "$1" ]; then
 else
     shift
 fi
-API_URL="https://raw.githubusercontent.com/hyperledger/aries-cloudagent-python/${VERSION}/open-api/openapi.json"
+API_URL="https://raw.githubusercontent.com/digital-credential-frameworks/acapy/${VERSION}/open-api/openapi.json"
 echo "Generating models for ${API_URL}"
 
 ${CONTAINER_RUNTIME} build -t ${NAME} - << DOCKERFILE

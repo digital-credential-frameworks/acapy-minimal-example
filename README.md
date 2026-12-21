@@ -1,6 +1,6 @@
 # ACA-Py Minimal Example (AME)
 
-The ACA‑Py Minimal Example (AME) is a streamlined, containerized toolkit for developers and integration engineers working with the the [OpenWallet Foundation](https://openwallet.foundation)'s ACA‑Py digital trust agent. It’s ideal for those who want to quickly reproduce bugs, test features, or experiment with protocols without navigating complex infrastructure setup. By providing pre-configured Docker environments, a simple “hackable” controller API, and ready‑to‑run protocol scenarios (like issuing credentials or establishing DID‑based connections), AME accelerates feedback loops, makes debugging more efficient, and simplifies collaboration. Whether you’re testing edge‑case behaviors, executing integration tests, or demonstrating functionality, this minimal setup keeps focus on core interactions with ACA‑Py—rather than managing deployment overhead.
+The ACA‑Py Minimal Example (AME) is a streamlined, containerized toolkit for developers and integration engineers working with the ACA‑Py digital trust agent, part of [Digital Credential Frameworks](https://github.com/digital-credential-frameworks) (DCF), an LF Decentralized Trust project. It’s ideal for those who want to quickly reproduce bugs, test features, or experiment with protocols without navigating complex infrastructure setup. By providing pre-configured Docker environments, a simple “hackable” controller API, and ready‑to‑run protocol scenarios (like issuing credentials or establishing DID‑based connections), AME accelerates feedback loops, makes debugging more efficient, and simplifies collaboration. Whether you’re testing edge‑case behaviors, executing integration tests, or demonstrating functionality, this minimal setup keeps focus on core interactions with ACA‑Py—rather than managing deployment overhead.
 
 - **Who it’s for**: Developers and integration engineers working with ACA‑Py.
 - **Why it’s useful**: Simplifies and accelerates testing, debugging, and experimentation.
@@ -52,7 +52,7 @@ to be used), and the [integration test controllers in ACA-Py's BDD tests].
 [acapy-client]: https://github.com/Indicio-tech/acapy-client
 [aries-cloudcontroller]: https://github.com/didx-xyz/aries-cloudcontroller-python
 [acapy-revocation-demo]: https://github.com/Indicio-tech/acapy-revocation-demo/
-[integration test controllers in ACA-Py's BDD tests]: https://github.com/openwallet-foundation/acapy/tree/main/demo/runners
+[integration test controllers in ACA-Py's BDD tests]: https://github.com/digital-credential-frameworks/acapy/tree/main/demo/runners
 
 The AME controller differs from these in a few key ways:
 
@@ -83,7 +83,7 @@ The AME controller differs from these in a few key ways:
 
 Several helper methods are included in the [protocols.py] script that are useful for causing two ACA-Py instances to engage in a protocol. The `Controller` instances connected to the ACA-Py instances are used to orchestrate each of the Admin API calls required and await the expected webhooks to see the given protocol through to completion.
 
-[protocols.py]: https://github.com/openwallet-foundation/acapy-minimal-example/tree/main/acapy_controller/protocols.py
+[protocols.py]: https://github.com/digital-credential-frameworks/acapy-minimal-example/tree/main/acapy_controller/protocols.py
 
 Some of the implemented protocols include:
 
@@ -224,5 +224,5 @@ docker build -t acapy-test -f docker/Dockerfile.run .
 ```
 
 Then remove the build mapping from the ACA-Py services (back in [the
-acapy-minimal-example](https://github.com/openwallet-foundation/acapy-minimal-example)
+acapy-minimal-example](https://github.com/digital-credential-frameworks/acapy-minimal-example)
 repo) and replace it with `image: acapy-test`

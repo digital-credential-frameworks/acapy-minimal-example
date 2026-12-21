@@ -17,13 +17,12 @@ cp LICENSE docs/LICENSE.md
 # Generate the main part of the mkdocs.yml file
 cat <<-EOF >${MKDOCS}
 site_name: ACA-Py Mininal Examples
-repo_name: openwallet-foundation/acapy-minimal-example
+repo_name: digital-credential-frameworks/acapy-minimal-example
 site_url: https://me.aca-py.org
-repo_url: https://github.com/openwallet-foundation/acapy-minimal-example
+repo_url: https://github.com/digital-credential-frameworks/acapy-minimal-example
 theme:
   name: material
-  logo: https://raw.githubusercontent.com/hyperledger/aries-acapy-docs/main/assets/Hyperledger_Aries_Logo_White.png
-  favicon: https://raw.githubusercontent.com/hyperledger/aries-cloudagent-python/main/docs/assets/aries-favicon.png
+  # TODO: Add logo and favicon entries here when ACA-Py or DCF artwork is available.
   icon:
     repo: fontawesome/brands/github
   palette:
